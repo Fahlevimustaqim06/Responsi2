@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UKM & Organisasi FMIPA UII</title>
+    <meta
+      name="description"
+      content="Pusat informasi UKM dan organisasi FMIPA UII — jelajahi, kenali, dan daftar langsung."
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <span class="blob blob-1"></span>
+      <span class="blob blob-2"></span>
+      <span class="blob blob-3"></span>
+      <span class="grid-dots"></span>
+    </div>
+
+    <header class="header">
+      <div class="container header__inner">
+        <a class="brand" href="#home" aria-label="Beranda">
+          <span class="brand__mark" aria-hidden="true">FMIPA</span>
+          <span class="brand__text">
+            <strong>UKM</strong> & Organisasi
+            <small>FMIPA UII</small>
+          </span>
+        </a>
+
+        <nav class="nav" id="nav">
+          <a href="#home" class="nav__link">Home</a>
+          <a href="#benefits" class="nav__link">Manfaat</a>
+          <a href="#about" class="nav__link">Tentang</a>
+          <a href="#ukm" class="nav__link">Daftar UKM</a>
+          <a href="#testimonials" class="nav__link">Testimoni</a>
+          <a href="#register" class="nav__link nav__cta">Daftar</a>
+        </nav>
+
+        <button
+          class="burger"
+          id="burger"
+          aria-label="Buka menu"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="home" class="hero section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 hero__content reveal">
+            <div class="pill">
+              <span class="pill__dot"></span>
+              Pusat Informasi • UKM & Organisasi FMIPA UII
+            </div>
+
+            <h1>
+              Temukan UKM/Organisasi yang cocok untuk
+              <span class="grad">minat & pengembangan dirimu</span>
+            </h1>
+
+            <p class="lead">
+              Jelajahi kegiatan, program kerja, dan komunitas di lingkungan
+              FMIPA UII. Kamu bisa daftar langsung lewat satu formulir di akhir
+              halaman.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#ukm">
+                Jelajahi UKM
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M13 5l7 7-7 7M4 12h15"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a class="btn btn--ghost" href="#register">Daftar Sekarang</a>
+            </div>
+
+            <div class="hero__stats">
+              <div class="stat">
+                <div class="stat__num" data-counter="12">0</div>
+                <div class="stat__label">UKM/Organisasi</div>
+              </div>
+              <div class="stat">
+                <div class="stat__num" data-counter="48">0</div>
+                <div class="stat__label">Program/Kegiatan</div>
+              </div>
+              <div class="stat">
+                <div class="stat__num" data-counter="1200">0</div>
+                <div class="stat__label">Anggota Aktif</div>
+              </div>
+            </div>
+
+            <div class="trust">
+              <span class="trust__badge">Kegiatan</span>
+              <span class="trust__badge">Kompetisi</span>
+              <span class="trust__badge">Relasi</span>
+              <span class="trust__badge">Soft skill</span>
+            </div>
+          </div>
+
+          <div class="col-lg-6 hero__visual reveal">
+            <div class="visualCard">
+              <div class="visualCard__top">
+                <div class="dot dot--g"></div>
+                <div class="dot dot--y"></div>
+                <div class="dot dot--r"></div>
+                <div class="visualCard__title">FMIPA Community Hub</div>
+              </div>
+
+              <div class="visualCard__body">
+                <div class="phone">
+                  <div class="phone__screen">
+                    <div class="phone__header">
+                      <div class="avatar" aria-hidden="true"></div>
+                      <div>
+                        <div class="miniTitle">Open Recruitment</div>
+                        <div class="miniSub">Pilih UKM • Isi form • Join</div>
+                      </div>
+                    </div>
+
+                    <div class="chipRow">
+                      <span class="chip">Riset</span>
+                      <span class="chip">Seni</span>
+                      <span class="chip">Olahraga</span>
+                      <span class="chip">Kepanitiaan</span>
+                    </div>
+
+                    <div class="miniCards">
+                      <div class="miniCard">
+                        <div class="miniIcon" aria-hidden="true"></div>
+                        <div>
+                          <div class="miniTitle">Info Kegiatan</div>
+                          <div class="miniSub">Update rutin tiap minggu</div>
+                        </div>
+                      </div>
+                      <div class="miniCard">
+                        <div
+                          class="miniIcon miniIcon--2"
+                          aria-hidden="true"
+                        ></div>
+                        <div>
+                          <div class="miniTitle">Daftar Cepat</div>
+                          <div class="miniSub">Satu formulir untuk semua</div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="chart">
+                      <div class="bar" style="height: 42%"></div>
+                      <div class="bar" style="height: 65%"></div>
+                      <div class="bar" style="height: 52%"></div>
+                      <div class="bar" style="height: 80%"></div>
+                      <div class="bar" style="height: 58%"></div>
+                    </div>
+
+                    <a class="phone__cta" href="#register"
+                      >Daftar di Akhir Halaman</a
+                    >
+                  </div>
+                </div>
+
+                <div class="floatingTag floatingTag--1">Gen Z Friendly</div>
+                <div class="floatingTag floatingTag--2">Terstruktur</div>
+                <div class="floatingTag floatingTag--3">Satu Form</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wave wave--top" aria-hidden="true">
+        <svg viewBox="0 0 1440 160" preserveAspectRatio="none">
+          <path
+            fill="#16a34a"
+            fill-opacity="1"
+            d="M0,64 C180,124 360,124 540,64 C720,4 900,4 1080,64 C1260,124 1380,124 1440,96 L1440,160 L0,160 Z"
+          ></path>
+        </svg>
+      </div>
+    </main>
+
+    <section id="benefits" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Manfaat Bergabung</h2>
+          <p>
+            Kamu bisa dapat pengalaman nyata, relasi, dan ruang eksplorasi yang
+            aman & seru.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6">
+            <article class="card h-100 reveal">
+              <div class="card__icon">🎯</div>
+              <h3>Pengembangan Diri</h3>
+              <p>
+                Latih kepemimpinan, komunikasi, dan problem solving lewat
+                program yang nyata.
+              </p>
+              <a href="#register" class="card__link">Mulai daftar</a>
+            </article>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <article class="card h-100 reveal">
+              <div class="card__icon">🤝</div>
+              <h3>Relasi & Komunitas</h3>
+              <p>
+                Temukan teman satu frekuensi, kolaborasi lintas prodi, dan
+                jaringan alumni.
+              </p>
+              <a href="#ukm" class="card__link">Lihat komunitas</a>
+            </article>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <article class="card h-100 reveal">
+              <div class="card__icon">🏆</div>
+              <h3>Prestasi & Portofolio</h3>
+              <p>
+                Ikut lomba, event, riset, atau project yang bisa masuk CV &
+                LinkedIn kamu.
+              </p>
+              <a href="#ukm" class="card__link">Cari program</a>
+            </article>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <article class="card h-100 reveal">
+              <div class="card__icon">🧭</div>
+              <h3>Arah Karier</h3>
+              <p>
+                Eksplor minat lebih cepat: organisasi, riset, sosial,
+                entrepreneurship, dan lain-lain.
+              </p>
+              <a href="#about" class="card__link">Pelajari lebih</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section--soft">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-md-6 about__left reveal">
+            <h2>Tentang Halaman Ini</h2>
+            <p class="lead">
+              Ini adalah landing page untuk membantu mahasiswa FMIPA UII
+              menemukan UKM/organisasi yang sesuai. Semua informasi ditampilkan
+              ringkas, dan pendaftaran dibuat simpel:
+              <strong>satu formulir untuk semua pilihan</strong>.
+            </p>
+            <div class="about__bullets">
+              <div class="bullet">
+                <div class="bullet__icon">✅</div>
+                <div>
+                  <div class="bullet__title">Terintegrasi</div>
+                  <div class="bullet__desc">
+                    Data kamu akan diteruskan ke pengurus UKM terkait.
+                  </div>
+                </div>
+              </div>
+              <div class="bullet">
+                <div class="bullet__icon">⚡</div>
+                <div>
+                  <div class="bullet__title">Cepat & Paperless</div>
+                  <div class="bullet__desc">
+                    Hemat waktu, kurangi penggunaan kertas formulir fisik.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 about__right reveal">
+            <img
+              src="Gambar.png"
+              class="img-fluid rounded"
+              alt="Deskripsi gambar"
+            />
+              <div class="aboutImage__inner"></div>
+              <span>Gedung FMIPA UII</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ukm" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Daftar UKM & Komunitas</h2>
+          <p>
+            Pilih kategori atau gunakan pencarian untuk menemukan rumah barumu.
+          </p>
+        </div>
+
+        <div class="filterBar reveal">
+          <div class="filterScroll">
+            <button class="chipBtn is-active" data-filter="all">Semua</button>
+            <button class="chipBtn" data-filter="Keilmuan">Keilmuan</button>
+            <button class="chipBtn" data-filter="Seni">Seni</button>
+            <button class="chipBtn" data-filter="Olahraga">Olahraga</button>
+            <button class="chipBtn" data-filter="Sosial">Sosial</button>
+            <button class="chipBtn" data-filter="Kepanitiaan">
+              Kepanitiaan
+            </button>
+          </div>
+          <input
+            type="text"
+            id="searchUkm"
+            class="searchBox"
+            placeholder="Cari UKM/kegiatan..."
+          />
+        </div>
+
+        <div id="ukmGrid" class="row g-4 mt-2"></div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section section--soft">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2>Apa Kata Mereka?</h2>
+          <p>Cerita dari mahasiswa yang sudah aktif di UKM/Organisasi.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="testiCard reveal">
+              <div class="testiText">
+                "Ikut komunitas keilmuan ngebantu banget pas ngerjain tugas
+                akhir. Temen diskusinya asik-asik."
+              </div>
+              <div class="testiUser">
+                <div class="testiAvatar">A</div>
+                <div>
+                  <div class="testiName">Andi Pratama</div>
+                  <div class="testiRole">Statistika '21</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="testiCard reveal">
+              <div class="testiText">
+                "Awalnya ragu ikut seni, ternyata malah jadi tempat healing
+                terbaik abis kuliah pusing."
+              </div>
+              <div class="testiUser">
+                <div class="testiAvatar" style="background: var(--green-3)">
+                  S
+                </div>
+                <div>
+                  <div class="testiName">Siti Aminah</div>
+                  <div class="testiRole">Kimia '22</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="testiCard reveal">
+              <div class="testiText">
+                "Dapet banyak relasi dari prodi lain pas jadi panitia event
+                fakultas. Seru parah!"
+              </div>
+              <div class="testiUser">
+                <div class="testiAvatar" style="background: #fbbf24">R</div>
+                <div>
+                  <div class="testiName">Rizky H.</div>
+                  <div class="testiRole">Farmasi '23</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="register" class="section">
+      <div class="container">
+        <div class="registerBox reveal">
+          <div class="row g-0">
+            <div class="col-md-5 register__left">
+              <h3>Siap Bergabung?</h3>
+              <p>Isi formulir berikut dengan data yang valid.</p>
+
+              <div class="steps">
+                <div class="step">
+                  <div class="stepNum">1</div>
+                  <div>Pilih UKM/Organisasi tujuan</div>
+                </div>
+                <div class="step">
+                  <div class="stepNum">2</div>
+                  <div>Lengkapi biodata diri</div>
+                </div>
+                <div class="step">
+                  <div class="stepNum">3</div>
+                  <div>Tunggu konfirmasi via WhatsApp/Email</div>
+                </div>
+              </div>
+
+              <div class="note">
+                <small>
+                  *Data kamu aman dan hanya digunakan untuk keperluan
+                  pendaftaran ini.
+                </small>
+              </div>
+            </div>
+
+            <div class="col-md-7 register__right">
+              <form id="regForm" name="submit-to-google-sheet">
+                <div class="form-group">
+                  <label for="fullName">Nama Lengkap</label>
+                  <input
+                    type="text"
+                    id="fullName"
+                    name="nama"
+                    placeholder="Contoh: Budi Santoso"
+                    required
+                    class="form-control-custom"
+                  />
+                </div>
+
+                <div class="row g-3">
+                  <div class="col-6 form-group">
+                    <label for="nim">NIM</label>
+                    <input
+                      type="text"
+                      id="nim"
+                      name="nim"
+                      placeholder="Contoh: 23523xxx"
+                      required
+                      class="form-control-custom"
+                    />
+                  </div>
+                  <div class="col-6 form-group">
+                    <label for="program">Program Studi</label>
+                    <select
+                      id="program"
+                      name="prodi"
+                      required
+                      class="form-control-custom"
+                    >
+                      <option value="" disabled selected>Pilih Prodi...</option>
+                      <option value="Statistika">Statistika</option>
+                      <option value="Kimia">Kimia</option>
+                      <option value="Farmasi">Farmasi</option>
+                      <option value="Pendidikan Kimia">Pendidikan Kimia</option>
+                      <option value="D3 Analisis Kimia">
+                        D3 Analisis Kimia
+                      </option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="row g-3 mt-1">
+                  <div class="col-6 form-group">
+                    <label for="phone">No. WhatsApp</label>
+                    <input
+                      type="tel"
+                      id="phone"
+                      name="whatsapp"
+                      placeholder="08xxxxxxxxxx"
+                      required
+                      class="form-control-custom"
+                    />
+                  </div>
+                  <div class="col-6 form-group">
+                    <label for="email">Email UII</label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      placeholder="xxxx@students.uii.ac.id"
+                      required
+                      class="form-control-custom"
+                    />
+                  </div>
+                </div>
+
+                <div class="form-group mt-3">
+                  <label for="ukmChoice">Pilih UKM Tujuan</label>
+                  <select
+                    id="ukmChoice"
+                    name="pilihan_ukm"
+                    required
+                    class="form-control-custom"
+                  >
+                    <option value="" disabled selected>Loading data...</option>
+                  </select>
+                </div>
+
+                <div class="form-group mt-3">
+                  <label for="reason">Alasan Bergabung (Singkat)</label>
+                  <textarea
+                    id="reason"
+                    name="alasan"
+                    rows="2"
+                    placeholder="Saya ingin..."
+                    required
+                    class="form-control-custom"
+                  ></textarea>
+                </div>
+
+                <div class="form-check mt-3">
+                  <input type="checkbox" id="agree" required />
+                  <label for="agree">
+                    Saya mengisi data dengan benar dan bersedia dihubungi.
+                  </label>
+                </div>
+
+                <div class="form-actions mt-4">
+                  <button type="submit" class="btn btn--primary btn--full">
+                    Kirim Pendaftaran
+                  </button>
+                  <button
+                    type="button"
+                    id="btnDemo"
+                    class="btn btn--ghost btn--full"
+                    style="margin-top: 10px"
+                  >
+                    Isi Demo (Test)
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="row g-5 footer__inner">
+          <div class="col-lg-4">
+            <div class="brand" style="margin-bottom: 1rem">
+              <span class="brand__mark">UII</span>
+              <span class="brand__text">
+                <strong>FMIPA</strong>
+                <small>Yogyakarta</small>
+              </span>
+            </div>
+            <p class="muted">
+              Landing page informasi & pendaftaran UKM/Organisasi. Silakan
+              sesuaikan data & tautan resmi.
+            </p>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="row g-4 footer__cols">
+              <div class="col-sm-4 fcol">
+                <div class="fcol__title">Menu</div>
+                <a href="#benefits">Manfaat</a>
+                <a href="#about">Tentang</a>
+                <a href="#ukm">Daftar UKM</a>
+                <a href="#register">Pendaftaran</a>
+              </div>
+
+              <div class="col-sm-4 fcol">
+                <div class="fcol__title">Info</div>
+                <a href="#home">Beranda</a>
+                <a href="#testimonials">Testimoni</a>
+                <a href="#register">Kontak</a>
+              </div>
+
+              <div class="col-sm-4 fcol">
+                <div class="fcol__title">Catatan</div>
+                <span class="muted">HTML • CSS • JS</span>
+                <span class="muted">LocalStorage (demo)</span>
+                <span class="muted">Siap di-upgrade</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <span
+            >© <span id="year"></span> FMIPA UII • Dibuat untuk landing page
+            UKM/Organisasi</span
+          >
+          <a href="#home" class="toTop">Kembali ke atas ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast">Pesan notifikasi</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
